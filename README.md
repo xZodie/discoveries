@@ -5,8 +5,9 @@ A collection of Glitches & Cut Content from games I like.
 
 | Game | Glitches | Unused Content |
 | :--- | :---: | :---: |
-| **Call of Duty: Modern Warfare (2019)** | ✔ | ✔ |
-| **Call of Duty: Modern Warfare 4** | ✔ | - |
+| **Call of Duty: Modern Warfare (2019)** | [✔](./glitches/call-of-duty/modern-warfare-2019) | [✔](./unused-content/call-of-duty/modern-warfare-2019) |
+| **Call of Duty: Modern Warfare 4** | [✔](./glitches/call-of-duty/modern-warfare-4) | - |
+
 
 
 ## License & Usage
