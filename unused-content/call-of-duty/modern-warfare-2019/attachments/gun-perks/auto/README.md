@@ -12,6 +12,7 @@ Has no effect on any other weapons.
 ## Notes
 * Tested in Version 1.20.4 Offline
 * The perk still *exists* on the other versions but due to server validation it is removed when you spawn in.
+* It's listed as "Semi Auto" in the gunsmith for some reason.
 
 ## Media
 * [Showcase YouTube Video](https://youtu.be/AE-oGIcm0fs) - A video showing both the FAL and FR 5.56 firing in full auto
