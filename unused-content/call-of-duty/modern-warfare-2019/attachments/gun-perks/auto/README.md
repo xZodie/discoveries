@@ -17,7 +17,7 @@ It has *slightly* different behavior depending on which you put it on though.
 * The localised name is "Semi Auto" despite doing the opposite.
 
 ## Media
-* [Showcase YouTube Video](https://youtu.be/AE-oGIcm0fs) - A video showing both the FAL and FR 5.56 firing in full auto
+[Showcase YouTube Video](https://youtu.be/AE-oGIcm0fs) - A video showing both the FAL and FR 5.56 firing in full auto
 
   <table>
   <tr>
