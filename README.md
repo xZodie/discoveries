@@ -1,6 +1,10 @@
 # Zodie's Discoveries
 A collection of Glitches & Cut Content from first person shooters I like.
 
+> [!IMPORTANT]
+> These glitches are not guaranteed to work in the most recent game build.
+> Whenever you see a Version Number, remember that this was when the glitch was *recorded*, not when it was last working.
+
 ## Recent Updates
 | Type | Game | Name | Description |
 | :--- | :---: | :--- | :--- |
@@ -43,14 +47,12 @@ A collection of Glitches & Cut Content from first person shooters I like.
 
 **Unused Content**
 - None yet...
-
-> [!IMPORTANT]
-> These glitches are not guaranteed to work in the most recent game build.
-> Whenever you see a Version Number, remember that this was when the glitch was *recorded*, not when it was last working.
   
 > [!WARNING]
 > Any macros, scripts, or tools distributed in this repository are provided strictly for archival, documentation, and bug reproduction purposes.
 > Do not use these in live games against real players.
+
+
 
 ## License & Usage
 [License: CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
