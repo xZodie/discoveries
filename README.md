@@ -1,6 +1,5 @@
 # Zodie's Discoveries
-A collection of Glitches & Cut Content from first person shooters I like.
-<sub>(Mostly Call of Duty Modern Warfare 2019...)</sub>
+A collection of Glitches & Cut Content from first person shooters I like. <br/>*(Mostly Call of Duty Modern Warfare 2019)*
 
 > [!IMPORTANT]
 > This repository is a *massive* work in progress.
