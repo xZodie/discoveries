@@ -6,6 +6,8 @@ A collection of Glitches & Cut Content from first person shooters I like.
 | :--- | :---: | :---: | :---: |
 | Unused | MW2019 | Linear Compensator | Unused muzzle attachment. |
 | Glitch | MW2019 | SND Bomb Trapping | Using equipment to "Trap" bombs in Search & Destroy |
+| Unused | MW2019 | Fuel Bomb Airstrike | Added a video of the unused "Fuel Bomb Airstrike" in action! |
+| Glitch | MW2019 | Rapid Fire | Added a Usable Razer Synapse v3 Macro File |
 
 ### Overview
 | Game | Glitches | Unused Content |
