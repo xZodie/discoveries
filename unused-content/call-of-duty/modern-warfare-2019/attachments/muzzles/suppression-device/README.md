@@ -12,7 +12,7 @@ Claims to give the gun the ability to "suppress nearby targets", but does no suc
 * Tested in Version 1.20.4 Offline
 * The muzzle still *exists* on the other versions but due to server validation it is removed when you spawn in.
 * Equipping it causes the weapon stat preview to glitch out, despite not modifying the stats at all.
-* In modern builds, it's localised name was changed to "Do not use".
+* In modern builds, its name was changed to "Do not use".
 
 ## Media
   <table>
