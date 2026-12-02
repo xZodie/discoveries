@@ -23,3 +23,4 @@ instead of giving you more **reserve** ammo, it increases **magazine capacity** 
 ## Media
 * fullyloaded_gunsmith.png : The perk visible in the gunsmith
 * fullyloaded_ingame.png : A visibly higher magazine size for the M4A1 (37)
+TODO: link to actual media.
