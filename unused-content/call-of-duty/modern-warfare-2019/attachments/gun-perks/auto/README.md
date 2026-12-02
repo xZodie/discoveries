@@ -1,8 +1,10 @@
 # Unused Gun Perk - Auto
 
 ## Information
-Can **only** be used on the FAL or the FR 5.56.
-Has no effect on any other weapons.
+Can **only** be used on the FAL or the FR 5.56, Has no effect on any other weapons.
+It has *slightly* different behavior depending on which you put it on though.*
+- **For the FR 5.56 :** The burst fire mode turns into Full Auto. It can be switched to single fire still.
+- **For the FAL:** The gun always fires in Full Auto, it cannot be changed back to semi auto.
 
 ## Internal Data
 * **Codename:** `gunperk_auto`
