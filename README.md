@@ -1,6 +1,3 @@
-> [!IMPORTANT]
-
-
 # Zodie's Discoveries
 A collection of Glitches & Cut Content from first person shooters I like.
 <sub>(Mostly Call of Duty Modern Warfare 2019...)</sub>
@@ -8,17 +5,15 @@ A collection of Glitches & Cut Content from first person shooters I like.
 > [!IMPORTANT]
 > This repository is a *massive* work in progress.
 > There's no actual documentation yet, but I'm working on it!
-> 
 > Also, Anything written here isn't guaranteed to work!
 > Whenever you see a Version Number, keep in mind that number is was game version the glitch was recorded on, and that it could have been fixed since then.
 
 ## Recent Updates
-None so far...
 | Type | Game | Name | Description |
 | :--- | :---: | :--- | :--- |
 | Unused | MW2019 | [Auto Conversion](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/auto) | Full Auto FAL & FR 5.56 Conversion. |
-| Unused | MW2019 | [Alternate Fully Loaded](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/fully-loaded) | Adds 25% magazine size|
-
+| Unused | MW2019 | [Alternate Fully Loaded](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/fully-loaded) | Adds 25% magazine size |
+| Unused | MW2019 | [Bling](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/bling) | Adds another attachment slot (or was supposed to..) |
 ## Overview
 | Game | Glitches | Unused Content |
 | :--- | :---: | :---: |
