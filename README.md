@@ -48,9 +48,10 @@ A collection of Glitches & Cut Content from first person shooters I like.
 **Unused Content**
 - None yet...
   
-> [!WARNING] Hey! Listen!
+> [!WARNING]
+> 
 > Any macros, scripts, or tools distributed in this repository are provided strictly for archival, documentation, and bug reproduction purposes.
-> Do not use these in live games against real players.
+> **Do not use these in live games against real players.**
 
 
 
