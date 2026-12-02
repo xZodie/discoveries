@@ -1,5 +1,6 @@
 # Zodie's Discoveries
 A collection of Glitches & Cut Content from first person shooters I like.
+<sub>(Mostly Call of Duty Modern Warfare 2019...)</sub>
 
 > [!IMPORTANT]
 > Anything written here isn't guaranteed to work / get patched in the most recent game build.
@@ -20,7 +21,7 @@ None so far...
 ## Game Overview
 
 ### Call of Duty: Modern Warfare (2019)
-<sub>still working on the documentation for these...)</sub>
+<sub>I'm still working on the documentation for these...</sub>
 
 **Glitches**
 - Global Rapid Fire
@@ -59,3 +60,4 @@ All glitch documentation, reproduction steps, images, and clips in this reposito
 
 - **Non-commercial sharing:** You may share or reference these findings for non-commercial purposes, provided you credit **xZodie** and link directly back to this repository.
 - **Commercial use prohibited:** You may **not** use this material in monetized YouTube/TikTok videos, ad-supported articles, or paid guides without explicit written permission.
+
