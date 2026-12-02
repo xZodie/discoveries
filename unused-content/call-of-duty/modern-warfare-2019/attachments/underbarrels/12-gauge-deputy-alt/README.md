@@ -1,7 +1,7 @@
 # Unused Underbarrel - 12 Gauge Deputy (Alternate)
 
 ## Information
-An alternate model for the 12 Gauge Deputy (Underbarrel Shotgun)
+An alternate model for the 12 Gauge Deputy (Underbarrel Shotgun).
 It is statistically identical to the regular underbarrel shotgun.
 
 ## Internal Data
