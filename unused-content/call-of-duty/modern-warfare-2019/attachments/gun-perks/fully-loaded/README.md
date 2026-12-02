@@ -14,7 +14,7 @@ This version works differently. instead of giving you more **reserve** ammo, it 
 * **Localised Name:** `Fully Loaded`
 * **Localised Description:** `^2[{attribute_pro}] Improved^7 starting ammo.`
 
-## Notes:
+## Notes
 * Tested in Version 1.20.4 Offline
 * The perk still *exists* on the other versions but due to server validation it is removed.
 
