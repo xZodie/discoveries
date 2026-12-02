@@ -1,13 +1,31 @@
 # Zodie's Discoveries
 A collection of Glitches & Cut Content from games I like.
 
-### Game List
+## Overview
 
 | Game | Glitches | Unused Content |
 | :--- | :---: | :---: |
-| **Call of Duty: Modern Warfare (2019)** | [✔](./glitches/call-of-duty/modern-warfare-2019) | [✔](./unused-content/call-of-duty/modern-warfare-2019) |
-| **Call of Duty: Modern Warfare 4** | [✔](./glitches/call-of-duty/modern-warfare-4) | - |
+| **Call of Duty: Modern Warfare (2019)** | [✔] | [✔] |
+| **Call of Duty: Modern Warfare 4** | [✔] | - |
 
+## Game Overview
+
+### Call of Duty: Modern Warfare (2019)
+
+**Glitches**
+- Global Rapid Fire
+- Completely Silent Shooting
+- S&D Bomb Trapping
+- One-hand Any Weapon
+- Invisible Attachments
+
+**Unused Content**
+- Weapons
+- Attachments
+- Field Upgrades
+- Killstreaks
+- Equipment
+- Perks
 
 
 ## License & Usage
