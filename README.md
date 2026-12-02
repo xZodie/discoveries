@@ -40,7 +40,7 @@ A collection of Glitches & Cut Content from first person shooters I like. <br/>*
 
 [**Unused Content**](./unused-content/call-of-duty/modern-warfare-2019)
 - [Weapons](./unused-content/call-of-duty/modern-warfare-2019/weapons)
-- [Attachments](./unused-content/call-of-duty/modern-warfare-2019/attachments)
+- [Attachments](./unused-content/call-of-duty/modern-warfare-2019/attachments/README.md)
 
 ### Call of Duty: Modern Warfare 4
 
