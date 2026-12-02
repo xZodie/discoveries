@@ -28,4 +28,3 @@ It had different firing sounds too, but they eventually removed it.
     </td>
   </tr>
 </table>
-TODO: REPLACE IMAGES
