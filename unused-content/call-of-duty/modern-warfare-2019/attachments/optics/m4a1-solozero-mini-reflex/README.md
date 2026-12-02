@@ -1,4 +1,4 @@
-# Cut Content - M4A1 Solozero Optics Mini Reflex
+# Removed Content - M4A1 w/ Solozero Optics Mini Reflex
 
 ## Information
 For some reason, you can't put this optic on the M4A1?
