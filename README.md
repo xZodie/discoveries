@@ -1,12 +1,13 @@
 # Zodie's Discoveries
 A collection of Glitches & Cut Content from games I like.
 
-## Overview
+### Overview
 
 | Game | Glitches | Unused Content |
 | :--- | :---: | :---: |
-| **Call of Duty: Modern Warfare (2019)** | [✔] | [✔] |
-| **Call of Duty: Modern Warfare 4** | [✔] | - |
+| [**Call of Duty: Modern Warfare (2019)**](#call-of-duty-modern-warfare-2019) | [✔] | [✔] |
+| [**Call of Duty: Modern Warfare 4 (2026)**](#call-of-duty-modern-warfare-4) | [✔] | - |
+
 
 ## Game Overview
 
@@ -26,6 +27,17 @@ A collection of Glitches & Cut Content from games I like.
 - Killstreaks
 - Equipment
 - Perks
+
+### Call of Duty: Modern Warfare 4
+
+**Glitches**
+- Rapid Fire with Specific Weapons
+- Riot Shield Pickup Storage
+- Silent & Invisible SND Bomb Plant
+
+**Cut Content**
+- None yet...
+
 
 
 ## License & Usage
