@@ -1,3 +1,4 @@
+
 # Unused Content - Sniper Rifle Iron Sights
 
 ## Information
@@ -14,10 +15,10 @@ All sniper rifles have unfolded Iron Sight models (apart from the Dragunov)
 <table>
   <tr>
     <td valign="middle" align="center">
-      <img width="803" height="446" alt="Screenshot 2026-12-02 210709" src="https://github.com/user-attachments/assets/827a1b05-a05b-4d5e-977b-d02e216c405e" />
+      <img width="966" height="657" alt="Screenshot 2026-12-02 212727" src="https://github.com/user-attachments/assets/f159f981-70c7-4228-91d8-2b387568e0f2" />
     </td>
     <td valign="middle" align="center">
-      <img width="911" height="770" alt="Screenshot 2026-12-02 211333" src="https://github.com/user-attachments/assets/5fcfd89c-eeab-460e-93a0-71ce14efefc2" />
+      <img width="1086" height="249" alt="Screenshot 2026-12-02 212641" src="https://github.com/user-attachments/assets/5599a169-9085-4c48-9556-d9159d496c01" />
     </td>
   </tr>
 </table>
