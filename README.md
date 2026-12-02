@@ -11,9 +11,9 @@ A collection of Glitches & Cut Content from first person shooters I like.
 ## Recent Updates
 | Type | Game | Name | Description |
 | :--- | :---: | :--- | :--- |
-| Unused | MW2019 | [Auto Conversion](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/auto) | Full Auto FAL & FR 5.56 Conversion. |
-| Unused | MW2019 | [Alternate Fully Loaded](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/fully-loaded) | Adds 25% magazine size |
-| Unused | MW2019 | [Bling](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/bling) | Adds another attachment slot (or was supposed to..) |
+| Unused | MW2019 | [Auto Conversion](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/auto) | Gun Perk. Full Auto FAL & FR 5.56 Conversion. |
+| Unused | MW2019 | [Alternate Fully Loaded](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/fully-loaded) | Gun Perk. Adds 25% magazine size |
+| Unused | MW2019 | [Bling](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/bling) | Gun Perk. Adds another attachment slot (or was supposed to..) |
 ## Overview
 | Game | Glitches | Unused Content |
 | :--- | :---: | :---: |
