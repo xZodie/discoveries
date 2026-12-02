@@ -1,10 +1,11 @@
 # Unused Gun Perk - Fully Loaded
 Not to be confused with the retail **Fully Loaded** perk.
 
+## Information
 Despite having the same name, This version works differently.
-
 instead of giving you more **reserve** ammo, it increases **magazine capacity** by 25% (always rounding down).
 
+### Examples
 | Weapon | Original Size | New Size |
 | :--- | :---: | :---: |
 | M4A1 | 30 | 37 |
