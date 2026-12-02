@@ -32,26 +32,20 @@ None so far...
 <sub>I'm still working on the documentation for these...</sub>
 
 [**Glitches**](./glitches/call-of-duty/modern-warfare-2019)
-- Global Rapid Fire
-- Completely Silent Shooting
-- S&D Bomb Trapping
-- One-hand Any Weapon
-- Invisible Attachments
+- [Global Rapid Fire](./glitches/call-of-duty/modern-warfare-2019/rapid-fire)
+- [Completely Silent Shooting](./glitches/call-of-duty/modern-warfare-2019/shot-sound-removal)
+- [S&D Bomb Trapping](./glitches/call-of-duty/modern-warfare-2019/snd-bomb-trapping)
+- [One-hand Any Weapon](./glitches/call-of-duty/modern-warfare-2019/one-hand-any-weapon)
+- [Invisible Attachments](./glitches/call-of-duty/modern-warfare-2019/invisible-attachments)
 
 [**Unused Content**](./unused-content/call-of-duty/modern-warfare-2019)
-- Weapons
-- Attachments
-- Field Upgrades
-- Killstreaks
-- Equipment
-- Perks
+- [Weapons](./unused-content/call-of-duty/modern-warfare-2019/weapons)
+- [Attachments](./unused-content/call-of-duty/modern-warfare-2019/attachments)
 
 ### Call of Duty: Modern Warfare 4
 
 [**Glitches**](./glitches/call-of-duty/modern-warfare-4)
-- Rapid Fire with Specific Weapons
-- Riot Shield Pickup Storage
-- Silent & Invisible SND Bomb Plant
+- None yet...
 
 [**Unused Content**](./unused-content/call-of-duty/modern-warfare-4)
 - None yet...
