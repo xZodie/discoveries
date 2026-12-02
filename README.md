@@ -14,10 +14,10 @@ A collection of Glitches & Cut Content from first person shooters I like.
 None so far...
 | Type | Game | Name | Description |
 | :--- | :---: | :--- | :--- |
-| | | |
+| - | - | - | - |
 
 
-### Overview
+## Overview
 | Game | Glitches | Unused Content |
 | :--- | :---: | :---: |
 | [**Call of Duty: Modern Warfare (2019)**](#call-of-duty-modern-warfare-2019) | [✔] | [✔] |
