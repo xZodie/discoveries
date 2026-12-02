@@ -46,9 +46,9 @@ A collection of Glitches & Cut Content from first person shooters I like.
   
 
 ## Disclaimer
-[!WARNING]
-Any macros, scripts, or tools distributed in this repository are provided strictly for archival, documentation, and bug reproduction purposes.
-Do not use these in live games against real players.
+> [!WARNING]
+> Any macros, scripts, or tools distributed in this repository are provided strictly for archival, documentation, and bug reproduction purposes.
+> Do not use these in live games against real players.
 
 ## License & Usage
 [License: CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
