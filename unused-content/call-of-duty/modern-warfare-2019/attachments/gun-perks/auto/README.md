@@ -14,6 +14,6 @@ Has no effect on any other weapons.
 * The perk still *exists* on the other versions but due to server validation it is removed when you spawn in.
 
 ## Media
-* [Showcase YouTube Video](https://youtu.be/Wf0g1AjP56g) - A video showing both the FAL and FR 5.56 firing in full auto
+* [Showcase YouTube Video](https://youtu.be/AE-oGIcm0fs) - A video showing both the FAL and FR 5.56 firing in full auto
 <img width="372" height="118" alt="Auto Gunsmith" src="https://github.com/user-attachments/assets/47c80aff-b8c5-4ae7-9bcd-3bb8b6b4f045" />
 <img width="366" height="199" alt="FR 5 56 Auto Switch" src="https://github.com/user-attachments/assets/5c86506b-6752-459e-8de8-a92a292d69ea" />
