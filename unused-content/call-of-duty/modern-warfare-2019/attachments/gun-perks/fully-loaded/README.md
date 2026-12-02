@@ -18,7 +18,7 @@ instead of giving you more **reserve** ammo, it increases **magazine capacity** 
 
 ## Notes
 * Tested in Version 1.20.4 Offline
-* The perk still *exists* on the other versions but due to server validation it is removed.
+* The perk still *exists* on the other versions but due to server validation it is removed when you spawn in.
 
 ## Media
 * fullyloaded_gunsmith.png : The perk visible in the gunsmith
