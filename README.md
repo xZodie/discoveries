@@ -1,13 +1,17 @@
 # Zodie's Discoveries
-A collection of Glitches & Cut Content from games I like.
+A collection of Glitches & Cut Content from first person shooters I like.
+
+## New Additions
+| Type | Game | Name | Description |
+| :--- | :---: | :---: | :---: |
+| Unused | MW2019 | Linear Compensator | Unused muzzle attachment. |
+| Glitch | MW2019 | SND Bomb Trapping | Using equipment to "Trap" bombs in Search & Destroy |
 
 ### Overview
-
 | Game | Glitches | Unused Content |
 | :--- | :---: | :---: |
 | [**Call of Duty: Modern Warfare (2019)**](#call-of-duty-modern-warfare-2019) | [✔] | [✔] |
 | [**Call of Duty: Modern Warfare 4 (2026)**](#call-of-duty-modern-warfare-4) | [✔] | - |
-
 
 ## Game Overview
 
@@ -35,10 +39,8 @@ A collection of Glitches & Cut Content from games I like.
 - Riot Shield Pickup Storage
 - Silent & Invisible SND Bomb Plant
 
-**Cut Content**
+**Unused Content**
 - None yet...
-
-
 
 ## License & Usage
 [License: CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
