@@ -9,7 +9,12 @@
 ### Magazines
 
 ### Muzzles
+- [Suppression Device](./muzzles/suppression-device/README.md)
+- [Suppressed Revolver](./muzzles/suppressed-revolver/README.md)
 
 ### Optics
+- [.50 GS Sniper Scope](./optics/scoped-deagle/README.md)
+- [Sniper Iron Sights](./optics/sniper-iron-sights/README.md)
+- [M4A1 Solozero Optics Mini Reflex](./optics/m4a1-solozero-mini-reflex/README.md)
 
 ### Underbarrels
