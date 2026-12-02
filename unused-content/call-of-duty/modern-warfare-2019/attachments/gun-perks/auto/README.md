@@ -2,19 +2,19 @@
 
 ## Information
 Can **only** be used on the FAL or the FR 5.56, Has no effect on any other weapons.
-It has *slightly* different behavior depending on which you put it on though.*
+It has *slightly* different behavior depending on which you put it on though.
 - **For the FR 5.56 :** The burst fire mode turns into Full Auto. It can be switched to single fire still.
 - **For the FAL:** The gun always fires in Full Auto, it cannot be changed back to semi auto.
 
 ## Internal Data
 * **Codename:** `gunperk_auto`
-* **Localised Name:** `Full-Auto Conversion.`
+* **Localised Name:** `Semi Auto`
 * **Localised Description:** `[{attribute_pro}] Fully-Automatic fire mode.`
 
 ## Notes
 * Tested in Version 1.20.4 Offline
 * The perk still *exists* on the other versions but due to server validation it is removed when you spawn in.
-* It's listed as "Semi Auto" in the gunsmith for some reason.
+* The localised name is "Semi Auto" despite doing the opposite.
 
 ## Media
 * [Showcase YouTube Video](https://youtu.be/AE-oGIcm0fs) - A video showing both the FAL and FR 5.56 firing in full auto
