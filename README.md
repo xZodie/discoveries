@@ -20,7 +20,7 @@ None so far...
 ## Game Overview
 
 ### Call of Duty: Modern Warfare (2019)
--# (still working on the documentation for these...)
+<small> (still working on the documentation for these...) </small>
 
 **Glitches**
 - Global Rapid Fire
