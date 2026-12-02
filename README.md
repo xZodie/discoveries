@@ -31,7 +31,7 @@ None so far...
 ### Call of Duty: Modern Warfare (2019)
 <sub>I'm still working on the documentation for these...</sub>
 
-**Glitches**
+[**Glitches**](./glitches/call-of-duty/modern-warfare-2019)
 - Global Rapid Fire
 - Completely Silent Shooting
 - S&D Bomb Trapping
@@ -48,7 +48,7 @@ None so far...
 
 ### Call of Duty: Modern Warfare 4
 
-**Glitches**
+[**Glitches**](./glitches/call-of-duty/modern-warfare-4)
 - Rapid Fire with Specific Weapons
 - Riot Shield Pickup Storage
 - Silent & Invisible SND Bomb Plant
