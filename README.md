@@ -16,6 +16,8 @@ A collection of Glitches & Cut Content from first person shooters I like. <br/>*
 | Unused | MW2019 | [Alternate Underbarrel Shotgun](./unused-content/call-of-duty/modern-warfare-2019/attachments/underbarrels/12-gauge-deputy-alt/README.md) | Underbarrel, An underbarrel shotgun variant with a different model. |
 | Unused | MW2019 | [Stance Training](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/stance-training/README.md) | Gun Perk, Decreases your recoil while crouching |
 | Unused | MW2019 | [Suppression Device](./unused-content/call-of-duty/modern-warfare-2019/attachments/muzzles/suppression-device/README.md) | Muzzle, Intended to cause a "suppression" effect on enemies. |
+| Removed | MW2019 | [Silenced .357](./unused-content/call-of-duty/modern-warfare-2019/attachments/muzzles/suppressed-revolver/README.md) | Muzzle, Any suppressor could be equipped to the .357 |
+| Removed | MW2019 | [Scoped .50 GS](./unused-content/call-of-duty/modern-warfare-2019/attachments/optics/scoped-deagle/README.md) | Optic, The .357's pistol scope could be used on the .50 GS |
 
 ## Overview
 | Game | Glitches | Unused Content |
