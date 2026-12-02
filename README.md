@@ -22,8 +22,8 @@ A collection of Glitches & Cut Content from first person shooters I like. <br/>*
 ## Overview
 | Game | Glitches | Unused Content |
 | :--- | :---: | :---: |
-| [**Call of Duty: Modern Warfare (2019)**](#call-of-duty-modern-warfare-2019) | [✔] | [✔] |
-| [**Call of Duty: Modern Warfare 4 (2026)**](#call-of-duty-modern-warfare-4) | [✔] | - |
+| [**Call of Duty: Modern Warfare (2019)**](#call-of-duty-modern-warfare-2019) | - | [✔] |
+| [**Call of Duty: Modern Warfare 4 (2026)**](#call-of-duty-modern-warfare-4) | - | - |
 
 ## Game Overview
 
