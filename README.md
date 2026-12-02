@@ -1,5 +1,13 @@
-# Zodie's Personal Discoveries Archive
-an archive of cut content & glitches from games I like.
+# Zodie's Discoveries
+A collection of Glitches & Cut Content from games I like.
+
+### Game List
+
+| Game | Glitches | Unused Content |
+| :--- | :---: | :---: |
+| **Call of Duty: Modern Warfare (2019)** | ✅ | ✅ |
+| **Call of Duty: Modern Warfare 4** | ✅ | ❌ |
+
 
 ## License & Usage
 [License: CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
