@@ -6,10 +6,13 @@ Despite having the same name, This version works differently.
 instead of giving you more **reserve** ammo, it increases **magazine capacity** by 25% (always rounding down).
 
 ### Examples
-| Weapon | Original Size | New Size |
+| Weapon Name | Original Mag Size | New Mag Size |
 | :--- | :---: | :---: |
 | M4A1 | 30 | 37 |
-| *TODO: Add more examples* | - | - |
+| Kilo 141 (100rnd Drum) | 100 | 125 |
+| Model 680 | 8 | 10 |
+| AX-50 | 5 | 6 |
+| P90 | 50 | 62 |
 
 ## Internal Data
 * **Codename:** `gunperk_xmags`
