@@ -1,14 +1,16 @@
 > [!IMPORTANT]
-> This repository is a *massive* work in progress.
-> There's no actual documentation yet, but I'm working on it!
+
 
 # Zodie's Discoveries
 A collection of Glitches & Cut Content from first person shooters I like.
 <sub>(Mostly Call of Duty Modern Warfare 2019...)</sub>
 
 > [!IMPORTANT]
-> Anything written here isn't guaranteed to work / get patched in the most recent game build.
-> Whenever you see a Version Number, remember that this was when the glitch was *recorded*, not when it was last working.
+> This repository is a *massive* work in progress.
+> There's no actual documentation yet, but I'm working on it!
+> 
+> Also, Anything written here isn't guaranteed to work!
+> Whenever you see a Version Number, keep in mind that number is was game version the glitch was recorded on, and that it could have been fixed since then.
 
 ## Recent Updates
 None so far...
@@ -36,7 +38,7 @@ None so far...
 - One-hand Any Weapon
 - Invisible Attachments
 
-**Unused Content**
+[**Unused Content**](./unused-content/call-of-duty/modern-warfare-2019)
 - Weapons
 - Attachments
 - Field Upgrades
@@ -51,12 +53,8 @@ None so far...
 - Riot Shield Pickup Storage
 - Silent & Invisible SND Bomb Plant
 
-**Unused Content**
+[**Unused Content**](./unused-content/call-of-duty/modern-warfare-4)
 - None yet...
-  
-> [!WARNING]
-> Any macros, scripts, or tools distributed in this repository are provided strictly for archival, documentation, and bug reproduction purposes.
-> **Do not use these in live games against real players.**
 
 *All referenced game titles, internal asset names, trademarks, and captured game footage belong to their respective owners (including Activision Publishing, Inc.).*
 
