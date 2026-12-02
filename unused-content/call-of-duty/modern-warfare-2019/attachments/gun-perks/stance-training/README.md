@@ -2,6 +2,7 @@
 
 ## Information
 Stance Training would reduce your recoil while crouched, but It's not listed by how much it would be reduced by.
+I've tried it in-game, and  I'm *pretty* sure it doesn't do anything. not in this build at least.
 
 ## Internal Data
 - **Codename:** `crouchrecoil`
@@ -20,5 +21,3 @@ Stance Training would reduce your recoil while crouched, but It's not listed by 
     </td>
   </tr>
 </table>
-
-TODO: link to actual media.
