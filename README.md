@@ -47,14 +47,12 @@ A collection of Glitches & Cut Content from first person shooters I like.
 
 **Unused Content**
 - None yet...
-  
+- 
 > [!WARNING]
-> 
 > Any macros, scripts, or tools distributed in this repository are provided strictly for archival, documentation, and bug reproduction purposes.
 > **Do not use these in live games against real players.**
 
-
-
+*All referenced game titles, internal asset names, trademarks, and captured game footage belong to their respective owners (including Activision Publishing, Inc.).*
 ## License & Usage
 [License: CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
 All glitch documentation, reproduction steps, images, and clips in this repository are licensed under **CC BY-NC 4.0** (Attribution-NonCommercial 4.0 International).
