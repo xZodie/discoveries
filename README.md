@@ -19,13 +19,14 @@ A collection of Glitches & Cut Content from first person shooters I like. <br/>*
 | Removed | MW2019 | [Silenced .357](./unused-content/call-of-duty/modern-warfare-2019/attachments/muzzles/suppressed-revolver/README.md) | Muzzle | Any suppressor could be equipped to the .357 |
 | Removed | MW2019 | [Scoped .50 GS](./unused-content/call-of-duty/modern-warfare-2019/attachments/optics/scoped-deagle/README.md) | Optic | The .357's pistol scope could be used on the .50 GS |
 
-## Overview
+## Content Overview
 | Game | Glitches | Unused Content |
 | :--- | :---: | :---: |
 | [**Call of Duty: Modern Warfare (2019)**](#call-of-duty-modern-warfare-2019) | - | [✔] |
+| **Call of Duty: Modern Warfare 2 (2022)** | - | - |
 | [**Call of Duty: Modern Warfare 4 (2026)**](#call-of-duty-modern-warfare-4) | - | - |
 
-## Game Overview
+## Content Index
 
 ### Call of Duty: Modern Warfare (2019)
 <sub>I'm still working on the documentation for these...</sub>
