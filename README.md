@@ -1,7 +1,8 @@
 # game-glitches
 A collection of glitches for whatever games I'm interested in.
 
-![License: CC BY-NC 4.0](https://shields.io)
+
+[License: CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
 
 
 ## License & Usage
