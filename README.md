@@ -5,7 +5,7 @@ A collection of Glitches & Cut Content from first person shooters I like. <br/>*
 > This repository is a *massive* work in progress,
 > More entries will be added over time!
 > Also, Any documented glitches aren't guaranteed to work on your end.
-> Whenever you see a README with a Version Number, keep in mind that number is was game version it was tested on, and it could be patched or changed now.
+> Whenever you see a README with a Version Number, keep in mind that number was the game version it was tested on, and it could be patched or changed now.
 
 ## Recent Updates
 | Type | Game | Name | Description |
