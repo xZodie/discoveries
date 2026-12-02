@@ -12,10 +12,11 @@ A collection of Glitches & Cut Content from first person shooters I like.
 
 ## Recent Updates
 None so far...
+<!--
 | Type | Game | Name | Description |
 | :--- | :---: | :--- | :--- |
-| - | - | - | - |
-
+| Unused | MW2019 | Gun | Unused Gun
+--> 
 
 ## Overview
 | Game | Glitches | Unused Content |
