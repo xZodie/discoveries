@@ -2,15 +2,15 @@
 A collection of Glitches & Cut Content from first person shooters I like. <br/>*(Mostly Call of Duty Modern Warfare 2019)*
 
 > [!IMPORTANT]
-> This repository is a *massive* work in progress.
-> There's no actual documentation yet, but I'm working on it!
-> Also, Anything written here isn't guaranteed to work!
-> Whenever you see a Version Number, keep in mind that number is was game version the glitch was recorded on, and it could be patched now.
+> This repository is a *massive* work in progress,
+> More entries will be added over time!
+> Also, Any documented glitches aren't guaranteed to work on your end.
+> Whenever you see a README with a Version Number, keep in mind that number is was game version it was tested on, and it could be patched or changed now.
 
 ## Recent Updates
 | Type | Game | Name | Description |
 | :--- | :---: | :--- | :--- |
-| Unused | MW2019 | [Auto Conversion](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/auto) | Gun Perk. Full Auto FAL & FR 5.56 Conversion. |
+| Unused | MW2019 | [Auto Conversion](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/auto/README.md) | Gun Perk. Full Auto FAL & FR 5.56 Conversion. |
 | Unused | MW2019 | [Alternate Fully Loaded](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/fully-loaded) | Gun Perk. Adds 25% magazine size |
 | Unused | MW2019 | [Bling](./unused-content/call-of-duty/modern-warfare-2019/attachments/gun-perks/bling) | Gun Perk. Adds another attachment slot (or was supposed to..) |
 | Unused | MW2019 | [Alternate Underbarrel Shotgun](./unused-content/call-of-duty/modern-warfare-2019/attachments/underbarrels/12-gauge-deputy-alt) | Underbarrel, An underbarrel shotgun variant with a different model. |
