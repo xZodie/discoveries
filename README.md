@@ -1,9 +1,9 @@
 # Zodie's Discoveries
 A collection of Glitches & Cut Content from first person shooters I like.
 
-## New Additions
+## Recent Updates
 | Type | Game | Name | Description |
-| :--- | :---: | :---: | :---: |
+| :--- | :---: | :--- | :--- |
 | Unused | MW2019 | Linear Compensator | Unused muzzle attachment. |
 | Glitch | MW2019 | SND Bomb Trapping | Using equipment to "Trap" bombs in Search & Destroy |
 | Unused | MW2019 | Fuel Bomb Airstrike | Added a video of the unused "Fuel Bomb Airstrike" in action! |
