@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This repository is a *massive* work in progress.
+> There's no actual documentation yet, but I'm working on it!
+
 # Zodie's Discoveries
 A collection of Glitches & Cut Content from first person shooters I like.
 <sub>(Mostly Call of Duty Modern Warfare 2019...)</sub>
@@ -10,6 +14,7 @@ A collection of Glitches & Cut Content from first person shooters I like.
 None so far...
 | Type | Game | Name | Description |
 | :--- | :---: | :--- | :--- |
+| | | |
 
 
 ### Overview
