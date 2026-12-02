@@ -1,6 +1,5 @@
 # Unused Gun Perk - Fully Loaded
-
-Not to be confused with the retail **Fully Loaded** perk.
+<sub>Not to be confused with the retail **Fully Loaded** perk.</sub>
 
 This version works differently. instead of giving you more **reserve** ammo, it increases **magazine capacity** by 25% (always rounding down).
 
@@ -18,4 +17,6 @@ This version works differently. instead of giving you more **reserve** ammo, it 
 * Tested in Version 1.20.4 Offline
 * The perk still *exists* on the other versions but due to server validation it is removed.
 
-TODO: ADD VIDEOS AND PICTURES
+## Media
+* fullyloaded_gunsmith.png : The perk visible in the gunsmith
+* fullyloaded_ingame.png : A visibly higher magazine size for the M4A1 (37)
