@@ -26,6 +26,7 @@ It would fire faster & have less recoil.
 | Max Ammo | 180 | 360 |
 | Mag Size | 30 | 60 |
 | Starting Ammo | 90 | 180 |
+
 TODO: add more stat changes
 
 ## Media
