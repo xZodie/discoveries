@@ -7,9 +7,14 @@ It would fire faster & have less recoil.
 ## Internal Data
 * **Codename:** `calsmgdrums`
 * **Localised Name:** `9mm Para 60-Round Drums`
-* **Localised Description:** N/A
-* **Attachment Icon:** `icon_attachment_ar_tango21_drummag`
-* **Attachment Model:** `attachment_vm_ar_tango21_drummag` / `attachment_wm_ar_tango21_drummag`
+* **Localised Description:** Unknown
+* **Attachment Icon:**
+- Gunsmith: `icon_attachment_ar_tango21_drummag`
+- Dynamic: `icon_dyn_attachment_ar_tango21_drummag`
+* **Attachment Models:**
+- Worldmodel: `attachment_wm_ar_tango21_drummag`
+- Viewmodel: `attachment_vm_ar_tango21_drummag`
+* **Attachment Id:** `10367`
 
 ## Notes
 * Tested in Version 1.20.4 Offline
