@@ -11,21 +11,21 @@ It would fire faster & have less recoil.
 
 ## Notes
 * Tested in Version 1.20.4 Offline
-* The magazine still *exists* on the other versions but due to server validation it is removed when you spawn in.
+* The magazine still *exists* on the other versions but server validation removes it when spawning.
 * I couldn't find a localised description made *specifically* for this attachment, but it's likely that it used the M4A1's 9mm conversion's description, or the drum mag description
   
-### Likely Descriptions
+### Possible Descriptions
 - **ATTACHMENTS/DESC_DRUMS**  : `Drum magazines maximize ammunition capacity at the expense of mobility.`
 - **ATTACHMENTS/DESC_CALSMG** : `Converts weapon to use 9mm ammunition.`
 
 ## Stat Changes
-| Stat Name | Default | 9mm Drums |
-| :--- | :---: | :---: |
-| Base Damage | 28 | 25 |
-| Minimum Damage | 18 | 16 |
-| Max Ammo | 180 | 360 |
-| Mag Size | 30 | 60 |
-| Starting Ammo | 90 | 180 |
+| Stat Name | Default | 9mm Drums | Change |
+| :--- | :---: | :---: | :---: |
+| Base Damage | 28 | 25 | -3 |
+| Minimum Damage | 18 | 16 | -2 |
+| Max Ammo | 180 | 360 | +180 |
+| Mag Size | 30 | 60 | +30 |
+| Starting Ammo | 90 | 180 | +90 |
 
 TODO: add more stat changes
 
