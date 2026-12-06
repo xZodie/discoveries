@@ -1,8 +1,8 @@
 # Cut Content - RAM-7 9mm Drums
 
 ## Information
-The Ram-7 has an unused magazine attachment for 60rnd 9mm drum mags.
-It would fire faster & have less recoil.
+The Ram-7 has an unused magazine attachment for 60-round 9mm drum magazines.
+It reduces damage, but increases fire rate & reduces recoil.
 
 ## Internal Data
 * **Codename:** `calsmgdrums`
