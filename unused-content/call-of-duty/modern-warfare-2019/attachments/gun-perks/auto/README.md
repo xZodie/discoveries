@@ -7,14 +7,19 @@ It has *slightly* different behavior depending on which you put it on though.
 - **For the FAL:** The gun always fires in Full Auto, it cannot be changed back to semi auto.
 
 ## Internal Data
-* **Codename:** `gunperk_auto`
-* **Localised Name:** `Semi Auto`
-* **Localised Description:** `[{attribute_pro}] Fully-Automatic fire mode.`
+* **Codename:** `calsmgdrums`
+* **Localised Name:** `9mm Para 60-Round Drums`
+* **Localised Description:** N/A
 
 ## Notes
 * Tested in Version 1.20.4 Offline
 * The perk still *exists* on the other versions but due to server validation it is removed when you spawn in.
-* The localised name is "Semi Auto" despite doing the opposite.
+* I couldn't find a localised description made *specifically* for this attachment, but it's likely that it used the M4A1's 9mm conversion's description, or the drum mag description
+  
+### Likely Descriptions
+- `Drum magazines maximize ammunition capacity at the expense of mobility.`
+- `Converts weapon to use 9mm ammunition.`
+  
 
 ## Media
 [Showcase YouTube Video](https://youtu.be/AE-oGIcm0fs) - A video showing both the FAL and FR 5.56 firing in full auto
