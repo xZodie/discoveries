@@ -33,8 +33,10 @@ It would fire faster & have less recoil.
 | Max Ammo | 180 | 360 | +180 |
 | Mag Size | 30 | 60 | +30 |
 | Starting Ammo | 90 | 180 | +90 |
+| Ammo Type | WEAPON/AMMO_5_56_NATO | WEAPON/AMMO_9_MM_PARA
+| Ammo Type (Localised) | 5.56 NATO | 9mm Parabellum
 
-TODO: add more stat changes
+TODO: add more stat changes, confirm base ammo type.
 
 ## Media
 [Showcase YouTube Video](https://youtu.be/XEW0XEWIOMo) - A video showing the 9mm Drums, with both normal & sleight of hand reloads.
