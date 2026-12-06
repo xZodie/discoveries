@@ -15,8 +15,8 @@ It would fire faster & have less recoil.
 * I couldn't find a localised description made *specifically* for this attachment, but it's likely that it used the M4A1's 9mm conversion's description, or the drum mag description
   
 ### Likely Descriptions
-- `Drum magazines maximize ammunition capacity at the expense of mobility.`
-- `Converts weapon to use 9mm ammunition.`
+- **ATTACHMENTS/DESC_DRUMS**  : `Drum magazines maximize ammunition capacity at the expense of mobility.`
+- **ATTACHMENTS/DESC_CALSMG** : `Converts weapon to use 9mm ammunition.`
 
 ## Stat Changes
 | Stat Name | Default | 9mm Drums |
