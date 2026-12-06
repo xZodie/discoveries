@@ -8,6 +8,8 @@ It would fire faster & have less recoil.
 * **Codename:** `calsmgdrums`
 * **Localised Name:** `9mm Para 60-Round Drums`
 * **Localised Description:** N/A
+* **Attachment Icon:** `icon_attachment_ar_tango21_drummag`
+* **Attachment Model:** `attachment_vm_ar_tango21_drummag` / `attachment_wm_ar_tango21_drummag`
 
 ## Notes
 * Tested in Version 1.20.4 Offline
@@ -30,7 +32,7 @@ It would fire faster & have less recoil.
 TODO: add more stat changes
 
 ## Media
-[Showcase YouTube Video](https://youtu.be/XEW0XEWIOMo) - A video showing the 9mm Drums.
+[Showcase YouTube Video](https://youtu.be/XEW0XEWIOMo) - A video showing the 9mm Drums, with both normal & sleight of hand reloads.
 Note that the suppressed firing sound is glitched. this is likely due to a wrongly configured weapon soundbank.
 TODO: find which soundbank has the 9mm sounds & add in what causes the loudened sfx when suppressed.
 
