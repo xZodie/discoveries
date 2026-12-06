@@ -20,7 +20,13 @@ All sniper rifles have unfolded Iron Sight models (apart from the Dragunov)
     <td valign="middle" align="center">
       <img width="1086" height="249" alt="Screenshot 2026-12-02 212641" src="https://github.com/user-attachments/assets/5599a169-9085-4c48-9556-d9159d496c01" />
     </td>
+    <td valign="middle" align="center">
+      <img width="1384" height="394" alt="Screenshot 2026-12-06 212506" src="https://github.com/user-attachments/assets/caa679ed-fa26-4f4b-80a2-556a6735b205" />
+    </td>
+    <td valign="middle" align="center">
+      <img width="1294" height="382" alt="Screenshot 2026-12-06 212457" src="https://github.com/user-attachments/assets/ab160055-4114-4a69-b117-a5a8cb02fa36" />
+    </td>
   </tr>
 </table>
 
-TODO: check beta build, see if it's not usable there either.
+TODO: go to build 1.67 & find image for rytec AMR
