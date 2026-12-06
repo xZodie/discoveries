@@ -11,7 +11,7 @@ It would fire faster & have less recoil.
 
 ## Notes
 * Tested in Version 1.20.4 Offline
-* The perk still *exists* on the other versions but due to server validation it is removed when you spawn in.
+* The magazine still *exists* on the other versions but due to server validation it is removed when you spawn in.
 * I couldn't find a localised description made *specifically* for this attachment, but it's likely that it used the M4A1's 9mm conversion's description, or the drum mag description
   
 ### Likely Descriptions
@@ -26,10 +26,12 @@ It would fire faster & have less recoil.
 | Max Ammo | 180 | 360 |
 | Mag Size | 30 | 60 |
 | Starting Ammo | 90 | 180 |
+TODO: add more stat changes
 
 ## Media
 [Showcase YouTube Video](https://youtu.be/XEW0XEWIOMo) - A video showing the 9mm Drums.
-Note that the suppressed firing sound is glitched. this is likely due to a wrongly configured weapon soundbank
+Note that the suppressed firing sound is glitched. this is likely due to a wrongly configured weapon soundbank.
+TODO: find which soundbank has the 9mm sounds & add in what causes the loudened sfx when suppressed.
 
 <table>
   <tr>
@@ -41,4 +43,5 @@ Note that the suppressed firing sound is glitched. this is likely due to a wrong
     </td>
   </tr>
 </table>
+
 
