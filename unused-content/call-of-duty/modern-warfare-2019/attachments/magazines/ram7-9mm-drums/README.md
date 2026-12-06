@@ -1,1 +1,44 @@
+# Cut Content - RAM-7 9mm Drums
+
+## Information
+The Ram-7 has an unused magazine attachment for 60rnd 9mm drum mags.
+It would fire faster & have less recoil.
+
+## Internal Data
+* **Codename:** `calsmgdrums`
+* **Localised Name:** `9mm Para 60-Round Drums`
+* **Localised Description:** N/A
+
+## Notes
+* Tested in Version 1.20.4 Offline
+* The perk still *exists* on the other versions but due to server validation it is removed when you spawn in.
+* I couldn't find a localised description made *specifically* for this attachment, but it's likely that it used the M4A1's 9mm conversion's description, or the drum mag description
+  
+### Likely Descriptions
+- `Drum magazines maximize ammunition capacity at the expense of mobility.`
+- `Converts weapon to use 9mm ammunition.`
+
+## Stat Changes
+| Stat Name | Default | 9mm Drums |
+| :--- | :---: | :---: |
+| Base Damage | 28 | 25 |
+| Minimum Damage | 18 | 16 |
+| Max Ammo | 180 | 360 |
+| Mag Size | 30 | 60 |
+| Starting Ammo | 90 | 180 |
+
+## Media
+[Showcase YouTube Video](https://youtu.be/XEW0XEWIOMo) - A video showing the 9mm Drums.
+Note that the suppressed firing sound is glitched. this is likely due to a wrongly configured weapon soundbank
+
+<table>
+  <tr>
+    <td valign="middle" align="center">
+      <img width="798" height="563" alt="Screenshot 2026-12-06 215030" src="https://github.com/user-attachments/assets/982ff2a7-ed22-40cd-b32d-0fae4537e9b1" />
+    </td>
+    <td valign="middle" align="center">
+      <img width="1195" height="613" alt="Screenshot 2026-12-06 215006" src="https://github.com/user-attachments/assets/25ec32c5-141a-4fd0-930d-4d081c8a00f4" />
+    </td>
+  </tr>
+</table>
 
