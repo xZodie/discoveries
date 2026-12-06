@@ -8,7 +8,7 @@ It would fire faster & have less recoil.
 * **Codename:** `calsmgdrums`
 * **Localised Name:** `9mm Para 60-Round Drums`
 * **Localised Description:** Unknown
-* **Attachment Icon:**
+* **Attachment Icons:**
 - Gunsmith: `icon_attachment_ar_tango21_drummag`
 - Dynamic: `icon_dyn_attachment_ar_tango21_drummag`
 * **Attachment Models:**
@@ -20,8 +20,8 @@ It would fire faster & have less recoil.
 * Tested in Version 1.20.4 Offline
 * The magazine still *exists* on the other versions but server validation removes it when spawning.
 * I couldn't find a localised description made *specifically* for this attachment, but it's likely that it used the M4A1's 9mm conversion's description, or the drum mag description
-  
-### Possible Descriptions
+
+## Possible Descriptions
 - **ATTACHMENTS/DESC_DRUMS**  : `Drum magazines maximize ammunition capacity at the expense of mobility.`
 - **ATTACHMENTS/DESC_CALSMG** : `Converts weapon to use 9mm ammunition.`
 
@@ -51,5 +51,3 @@ TODO: find which soundbank has the 9mm sounds & add in what causes the loudened 
     </td>
   </tr>
 </table>
-
-
