@@ -33,8 +33,8 @@ It reduces damage, but increases fire rate & reduces recoil.
 | Max Ammo | 180 | 360 | +180 |
 | Mag Size | 30 | 60 | +30 |
 | Starting Ammo | 90 | 180 | +90 |
-| Ammo Type | WEAPON/AMMO_5_56_NATO | WEAPON/AMMO_9_MM_PARA
-| Ammo Type (Localised) | 5.56 NATO | 9mm Parabellum
+| Ammo Type | WEAPON/AMMO_5_56_NATO | WEAPON/AMMO_9_MM_PARA | N/A |
+| Ammo Type (Localised) | 5.56 NATO | 9mm Parabellum | N/A |
 
 TODO: add more stat changes, confirm base ammo type.
 
