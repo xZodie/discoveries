@@ -52,6 +52,9 @@ A collection of Glitches & Cut Content from first person shooters I like. <br/>*
 
 *All referenced game titles, internal asset names, trademarks, and captured game footage belong to their respective owners (including Activision Publishing, Inc.).*
 
+## Contact
+For inquiries, corrections, additional information or collaboration, you can reach me at xZodie@proton.me!
+
 ## License & Usage
 
 Original documentation, written research, and other original contributions in this repository are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
