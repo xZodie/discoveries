@@ -3,6 +3,7 @@
 
 ## Information
 All sniper rifles have unfolded Iron Sight models (apart from the Dragunov)
+Aiming in with them is strange, as they don't have proper FOV values or offsets in some cases.
 
 ## Notes
 * Tested in Version 1.20.4 Offline
@@ -26,7 +27,17 @@ All sniper rifles have unfolded Iron Sight models (apart from the Dragunov)
     <td valign="middle" align="center">
       <img width="1294" height="382" alt="Screenshot 2026-12-06 212457" src="https://github.com/user-attachments/assets/ab160055-4114-4a69-b117-a5a8cb02fa36" />
     </td>
+    <td valign="middle" align="center">
+      <img width="1032" height="604" alt="Screenshot 2026-12-06 212847" src="https://github.com/user-attachments/assets/60f377f5-f04f-40a5-b44f-3b11155e7684" />
+    </td>
+    <td valign="middle" align="center">
+      <img width="1137" height="659" alt="Screenshot 2026-12-06 212836" src="https://github.com/user-attachments/assets/a1271cfc-a8f9-4041-ba70-426b037fa5dd" />
+    </td>
+    
   </tr>
 </table>
+
+
+
 
 TODO: go to build 1.67 & find image for rytec AMR
