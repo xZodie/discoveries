@@ -6,7 +6,7 @@ It reduces damage, but increases fire rate & reduces recoil.
 
 ## Internal Data
 * **Codename:** `calsmgdrums`
-* **Localised Name:** `9mm Para 60-Round Drums` (ATTACHMENTS/DRUMS_TANGO21)
+* **Localised Name:** `9mm Para 60-Round Drums` (attachments/drums_tango21)
 * **Localised Description:** Unknown
 * **Attachment Icons:**
 - Gunsmith: `icon_attachment_ar_tango21_drummag`
