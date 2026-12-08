@@ -1,4 +1,4 @@
-<img width="1919" height="1079" alt="Screenshot 2026-12-08 140755" src="https://github.com/user-attachments/assets/455c01d2-0374-4f9b-b60a-3e88c16df608" /># Unused Lethal Equipment - Chaff Grenade
+# Unused Lethal Equipment - Chaff Grenade
 
 ## Information
 An unused tactical that would act as an EMP grenade.
