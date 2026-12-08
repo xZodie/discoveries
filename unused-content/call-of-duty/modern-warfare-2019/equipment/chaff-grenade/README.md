@@ -2,11 +2,9 @@
 
 ## Information
 An unused tactical that would act as an EMP grenade.
-It seems to be very unfinished, as there's quite a lot of placeholder images that appear when using it.
 It appears to use the stun grenade's model, but has an EMP effect on enemies.
 Their HUD will glitch out, and their crosshair + reticles will be disabled for a short time.
 In testing, it was able to destroy my munitions boxes, even through walls.
-It's effect passes through walls, similar to a snapshot grenade
 
 ## Internal Data
 * **Codename:** `equip_emp`
