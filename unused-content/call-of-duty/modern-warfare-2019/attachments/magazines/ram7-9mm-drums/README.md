@@ -22,8 +22,8 @@ It reduces damage, but increases fire rate & reduces recoil.
 * I couldn't find a localised description made *specifically* for this attachment, but it's likely that it used the M4A1's 9mm conversion's description, or the drum mag description
 
 ## Possible Descriptions
-- **ATTACHMENTS/DESC_DRUMS**  : `Drum magazines maximize ammunition capacity at the expense of mobility.`
-- **ATTACHMENTS/DESC_CALSMG** : `Converts weapon to use 9mm ammunition.`
+- **attachments/desc_drums**  : `Drum magazines maximize ammunition capacity at the expense of mobility.`
+- **attachments/desc_calsmg** : `Converts weapon to use 9mm ammunition.`
 
 ## Stat Changes
 | Stat Name | Default | 9mm Drums | Change |
@@ -33,7 +33,7 @@ It reduces damage, but increases fire rate & reduces recoil.
 | Max Ammo | 180 | 360 | +180 |
 | Mag Size | 30 | 60 | +30 |
 | Starting Ammo | 90 | 180 | +90 |
-| Ammo Type | WEAPON/AMMO_5_56_NATO | WEAPON/AMMO_9_MM_PARA | N/A |
+| Ammo Type | weap/ammo_5_56_nato | weapon/ammo_9_mm_para | N/A |
 | Ammo Type (Localised) | 5.56 NATO | 9mm Parabellum | N/A |
 
 TODO: add more stat changes, confirm base ammo type.
