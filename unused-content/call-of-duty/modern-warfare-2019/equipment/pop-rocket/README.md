@@ -16,8 +16,7 @@ It seems to be very unfinished, as there's quite a lot of placeholder images tha
 ## Notes
 * Tested in Beta Offline.
 * The pop rocket still *exists* on the other versions but server validation removes it when spawning.
-* It's likely that the functionality for the pop rocket was removed in later versions, and the beta is the only version with any "functionality"
-
+* Functionality was removed in later versions, but the data remains
 
 TODO: 
 ## Media
