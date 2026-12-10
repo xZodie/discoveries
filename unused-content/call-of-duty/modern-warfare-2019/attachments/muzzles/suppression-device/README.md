@@ -9,10 +9,10 @@ Claims to give the gun the ability to "suppress nearby targets", but does no suc
 * **Localised Description:** `Provides the weapon with the ability to Suppress targets where nearby shots will cause the enemy's view to be disturbed.\n`
 
 ## Notes
-* Tested in Version 1.20.4 Offline
+* Tested in Version 1.20.4 Offline & Beta Offline
 * The muzzle still *exists* on the other versions but due to server validation it is removed when you spawn in.
 * Equipping it causes the weapon stat preview to glitch out, despite not modifying the stats at all.
-* In modern builds, its name was changed to "Do not use".
+* In modern builds, its name reads "Do not use" instead of "Suppression Device". I am unsure of why this was changed. Maybe it was planned to come back eventually, but was scrapped?
 
 ## Media
   <table>
@@ -25,5 +25,3 @@ Claims to give the gun the ability to "suppress nearby targets", but does no suc
     </td>
   </tr>
 </table>
-
-TODO: LAUNCH BETA MW2019 BUILD AND TRY IT THERE
